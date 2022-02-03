@@ -20,6 +20,7 @@ It consists of ten exercises of different levels and technologies. You can find 
 Also, we would like you to assess your knowledge level on a scale from 1-5 for the following items _(where **1** = `none` and **5** = `expert`)_:
 
 * Vanilla JS
+* Typescript
 * HTML
 * CSS (Less/SASS)
 * JS Frameworks (Angular 2+, React, Vue)
