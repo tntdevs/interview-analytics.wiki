@@ -16,6 +16,7 @@ It consists of ten exercises of different levels and technologies. You can find 
 * [Exercise 08](https://github.com/tntdevs/interview/wiki/08.-Exercise)
 * [Exercise 09](https://github.com/tntdevs/interview/wiki/09.-Exercise)
 * [Exercise 10](https://github.com/tntdevs/interview/wiki/10.-Exercise)
+* [Exercise 11](https://github.com/tntdevs/interview-analytics/wiki/Exercise-11)
 
 Also, we would like you to assess your knowledge level on a scale from 1-5 for the following items _(where **1** = `none` and **5** = `expert`)_:
 
@@ -32,7 +33,7 @@ _Please, send it together with the exercises' answers in a separated _markdown_ 
 
 ## Important Instructions
 
-* The answers for the exercises `01`, `02` and `03` should be delivered each as a _markdown_ file.
+* The answers for the exercises `01`, `02`,`03` and `11` should be delivered each as a _markdown_ file.
 * On each file, you'll code the `JS/HTML/CSS` changes you would do on the page;
 * All the javascript code that you'll write should be runnable into the browser's console;
 * You should deliver each exercise into different files;
