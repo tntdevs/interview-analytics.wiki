@@ -7,4 +7,4 @@
 5. What are the challenges you have faced when building a form in Angular? How did you solve these challenges?
 6. Consider the following Hello component, what would be logged in the console? Please indicate the correct log order and provide an explanation.
 
-https://github.com/tntdevs/interview-survey/blob/master/img/ex-hello-comp.JPG
+![](https://github.com/tntdevs/interview-survey/blob/master/img/ex-hello-comp.JPG)
